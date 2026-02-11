@@ -19,10 +19,10 @@ Centralized automation and DevOps infrastructure for UKSF Taskforce Alpha mod pr
 ## 📋 Technical Documentation
 
 Explore our in-depth DevOps guides:
-- [**Architecture & Standards**](docs/ARCHITECTURE.md): The "Logic vs. Assets" model and VFS rules.
-- [**Environment Setup**](docs/SETUP.md): Zero-to-hero guide for Linux, SteamCMD, and Mikero tools.
-- [**Production Workflow**](docs/WORKFLOW.md): Step-by-step "Runbook" from scaffold to Steam Workshop.
-- [**Troubleshooting**](docs/TROUBLESHOOTING.md): Fixes for Launcher corruption and Btrfs redownload loops.
+- [**Architecture & Standards**](Architecture-and-Standards): The "Logic vs. Assets" model and VFS rules.
+- [**Environment Setup**](Environment-Setup): Zero-to-hero guide for Linux, SteamCMD, and Mikero tools.
+- [**Production Workflow**](Production-Workflow): Step-by-step "Runbook" from scaffold to Steam Workshop.
+- [**Troubleshooting**](Troubleshooting): Fixes for Launcher corruption and Btrfs redownload loops.
 
 ## ⚖ License
 
