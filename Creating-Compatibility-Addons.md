@@ -68,3 +68,23 @@ class CfgVehicles {
 - **Insignia**: `CfgUnitInsignia` classes do not need to be listed in `units[]` but are often tracked there for mission compatibility.
 - **Missing Models**: If you see "No entry...model" errors, it usually means your `requiredAddons` is missing a dependency that the original mod relied on.
 
+
+## 5. Standardized Damage Model (Campaign Vehicles)
+
+To ensure consistency across the unit's campaign assets, we use a "Realistic Reinforced" model. This ignores high-frequency, low-damage noise while ensuring vehicles are vulnerable to correct calibers.
+
+**Formula:** `Threshold = Vehicle Armor x minimalHit`
+
+| Vehicle Type | Base Armor | minimalHit | Threshold | Real-world Effect |
+|--------------|------------|------------|-----------|-------------------|
+| **Technical**| 360        | 0.01       | 3.6       | Vulnerable to 5.56mm (hit 8) |
+| **Armored SUV**| 550      | 0.01       | 5.5       | Resistant to 5.56mm, vulnerable to 7.62mm (hit 12) |
+| **Glass**    | Any        | 0.001      | <1.0      | Breaks with any direct hit |
+
+### Usage in Code:
+```cpp
+armor = 360; 
+class HitPoints {
+    class HitEngine { armor = 2; minimalHit = 0.01; }; // Use 0.01 for 5.56 vulnerability
+};
+```
