@@ -1,31 +1,70 @@
-# Environment Setup Guide
+# ⚙️ Environment Setup Guide
 
-Follow these steps to initialize a professional UKSFTA development environment on Linux.
+Follow these steps to initialize a professional UKSFTA development environment. Our toolkit is designed for Linux environments but supports multiple distributions.
+
+---
 
 ## 1. System Dependencies
-Ensure the following base packages are installed:
+
+Select the command corresponding to your operating system to install the core development tools (Python 3, Git, Zip, SteamCMD).
+
+### 🐧 Ubuntu / Debian (Apt)
 ```bash
-sudo apt update && sudo apt install -y python3 python3-pip steamcmd zip git
+sudo apt update && sudo apt install -y python3 python3-pip steamcmd zip git gh
 ```
+
+### 🏔️ Arch Linux (Pacman)
+```bash
+sudo pacman -Syu python python-pip steamcmd zip git github-cli
+```
+
+### 🎩 Fedora (DNF)
+```bash
+sudo dnf install python3 python3-pip steamcmd zip git gh
+```
+
+### 😈 FreeBSD (Pkg)
+```bash
+sudo pkg install python3 py311-pip steam-utils zip git gh
+```
+
+---
 
 ## 2. Python Environment
-Install the `rich` library for the visual dashboard:
+
+Our tools utilize the `rich` library for high-fidelity terminal output and `requests` for Workshop interaction.
+
 ```bash
-pip install rich pytest
+pip install --user rich requests pytest
 ```
 
-## 3. Mikero Tools (DePbo Suite)
-We use version **0.10.13+**. 
-1. **Shared Library:** `libdepbo.so.0` must be in `$HOME/lib/`.
-2. **Binaries:** `makepbo`, `extractpbo`, and `rapify` must be in `$HOME/bin/`.
-3. **Library Path:** Ensure your `~/.bashrc` includes:
-   ```bash
-   export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HOME/lib
-   export PATH=$PATH:$HOME/bin
-   ```
+---
 
-## 4. UKSFTA Workspace Initialization
-1. Create a parent development directory: `mkdir UKSFTA-Dev && cd UKSFTA-Dev`
-2. Clone the tools: `git clone git@github.com:UKSFTA/UKSFTA-Tools.git`
-3. Run the bootstrap: `cd UKSFTA-Tools && ./bootstrap.sh`
-4. Use the `depbo` command to verify all tools are accessible.
+## 3. Toolchain Verification
+
+Once the system packages are installed, verify your environment using the built-in diagnostic tool:
+
+```bash
+./tools/workspace_manager.py check-env
+```
+
+The **Platinum DevOps Suite** will verify:
+- **HEMTT**: Unit-standard build engine.
+- **SteamCMD**: Dependency synchronization.
+- **Git GPG**: Cryptographic commit signing.
+- **Python Stack**: Management and auditing tools.
+
+---
+
+## 4. Workspace Initialization
+
+1. **Create Workspace**: `mkdir UKSFTA-Dev && cd UKSFTA-Dev`
+2. **Clone Tools**: `git clone git@github.com:UKSFTA/UKSFTA-Tools.git`
+3. **Bootstrap**: `cd UKSFTA-Tools && ./bootstrap.sh`
+4. **Link Projects**: Use the `update` command to propagate tools to your project repositories.
+
+---
+### 📖 Related Pages
+- [Architecture & Standards](Architecture-and-Standards)
+- [Workspace Update](Workspace-Update)
+- [Troubleshooting](Troubleshooting)
