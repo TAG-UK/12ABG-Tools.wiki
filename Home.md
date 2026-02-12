@@ -1,30 +1,32 @@
-# UKSFTA-Tools
+# 🛡️ UKSFTA Master Knowledge Hub
 
-Centralized automation and DevOps infrastructure for UKSF Taskforce Alpha mod projects. This repository is intended to be used as a **Git Submodule** within other unit projects.
+Welcome to the central technical repository for **UKSF Taskforce Alpha**. This wiki documents our professional-grade development infrastructure, unit standards, and automated DevOps workflows.
 
-## 🛠 Features
+## 🚀 Platinum DevOps Suite v1.2.0
 
-- **Workspace Manager**: Centralized `dashboard`, `sync`, and `test` suite for managing all unit projects.
-- **Build Hardening**: Automated `publishedid` injection and timestamp normalization to prevent Launcher corruption.
-- **Mod Integrity**: Deep PBO inspection tool to catch source leaks and header errors.
-- **HEMTT Integration**: Shared scripts and hooks for versioning, prefix checking, and artifact management.
-- **Scaffolding**: Rapid project creation with `Standard` and `CBA` templates.
+The [**Platinum DevOps Suite**](Creating-Compatibility-Addons) is our "Zero Trust" toolkit for managing Arma 3 projects with precision and security.
 
-## 🚀 Quick Start
+### 🌐 Workspace Operations
+- [**Sync & Synchronization**](Workspace-Sync): How we manage Workshop dependencies.
+- [**Tool Propagation**](Workspace-Update): Keeping all unit projects up to date.
 
-1. **Add Submodule**: `git submodule add git@github.com:UKSFTA/UKSFTA-Tools.git .uksf_tools`
-2. **Run Setup**: `python3 .uksf_tools/setup.py`
-3. **Open Dashboard**: `./tools/workspace_manager.py dashboard`
+### 🧠 Unit Intelligence
+- [**Intelligence Dashboards**](Unit-Intelligence): Monitoring versions, sizes, and CI status.
+- [**Workshop Auditing**](Workshop-Info): Querying live data from Steam.
 
-## 📋 Technical Documentation
+### 🔍 Assurance & Quality
+- [**Master Health Audit**](Assurance-Audit): Comprehensive unit-wide checks.
+- [**Security Guard**](Assurance-Security): Protecting tokens and private keys.
+- [**Performance Auditing**](Assurance-Performance): Texture and asset optimization.
 
-Explore our in-depth DevOps guides:
-- [**Architecture & Standards**](Architecture-and-Standards): The "Logic vs. Assets" model and VFS rules.
-- [**Environment Setup**](Environment-Setup): Zero-to-hero guide for Linux, SteamCMD, and Mikero tools.
-- [**Production Workflow**](Production-Workflow): Step-by-step "Runbook" from scaffold to Steam Workshop.
+### 🏗️ Production Workflow
 - [**Creating Compatibility Addons**](Creating-Compatibility-Addons): How to patch and extend external mods professionally.
-- [**Troubleshooting**](Troubleshooting): Fixes for Launcher corruption and Btrfs redownload loops.
+- [**Mission Standardization**](Mission-Setup): Bringing missions up to unit standards.
+- [**Release Management**](Production-Release): Signed packaging and Workshop publishing.
 
-## ⚖ License
+## 💻 Developer Experience (DX)
+- [**VS Code Tasks**](DX-VSCode): One-click development workflows.
+- [**Local Pre-Commit Hooks**](DX-GitHooks): Protecting the repository at the source.
 
-Licensed under the MIT License. See LICENSE for details.
+---
+*Maintained by the UKSFTA Technical Operations Team*
