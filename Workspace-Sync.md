@@ -1,14 +1,55 @@
-# Workspace Sync & Dependency Management
+# 🌐 Workspace Synchronization
 
-The `sync` command is the heart of the unit's dependency management system. It ensures that every developer is working with the exact same versions of external mods.
+The **Sync Engine** is the backbone of the unit's distributed development environment. It ensures that every machine in the unit—from developer workstations to the dedicated server—is running identical, bit-perfect versions of all mod dependencies.
 
-## Core Commands
-- **`./tools/workspace_manager.py sync`**: Pulls all Workshop dependencies defined in `mod_sources.txt` and updates `mods.lock`.
-- **`--offline`**: Skips SteamCMD downloads and synchronizes from the local Steam cache only.
+---
 
-## How it Works
-1. Scans `mod_sources.txt` for Workshop IDs.
-2. Resolves deep dependencies (e.g., if you add a mod that requires CBA, CBA is added automatically).
-3. Compares live Steam timestamps with `mods.lock`.
-4. Downloads missing/outdated PBOs via SteamCMD.
-5. Populates the `addons/` directory with the required files.
+## 🏗️ How it Works
+
+The system uses a **Lockfile Pattern** similar to modern software development (like NPM or Cargo):
+
+1. **Source of Truth**: `mod_sources.txt` defines which mods the project *needs*.
+2. **State Lock**: `mods.lock` records the exact Steam Workshop timestamp of the mod *currently in use*.
+3. **Resolution**: The sync tool fetches live data from the Steam API, identifies discrepancies, and uses **SteamCMD** to reconcile the local filesystem.
+
+---
+
+## 🚀 Core Commands
+
+### Full Synchronization
+Synchronize submodules and download all Workshop dependencies:
+```bash
+./tools/workspace_manager.py sync
+```
+
+### Offline Synchronization
+Sync from the local Steam cache only (skips SteamCMD/Network calls):
+```bash
+./tools/workspace_manager.py sync --offline
+```
+
+---
+
+## 📂 Project Structure
+A synchronized project will have the following layout:
+```text
+UKSFTA-Project/
+├── addons/
+│   ├── internal_component.pbo
+│   └── external_dependency.pbo  <-- Managed by Sync
+├── mod_sources.txt              <-- User defined
+└── mods.lock                    <-- Auto-generated
+```
+
+---
+
+## ⚠️ Important Notes
+> [!WARNING]
+> **Manual Changes**: Never manually copy PBOs into the `addons/` folder if they are managed by `mod_sources.txt`. They will be purged during the next sync.
+>
+> **Steam Login**: The first time you run a sync, you may be prompted for your Steam credentials. Use your development account.
+
+---
+### 📖 Related Pages
+- [Tool Propagation](Workspace-Update)
+- [Workshop Intelligence](Workshop-Info)
