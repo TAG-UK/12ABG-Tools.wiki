@@ -99,3 +99,9 @@ By keeping `armor` relatively low (150-300), we ensure that 5.56mm rounds have e
 4. [ ] `HitPoints` uses additive inheritance (`class HitBody: HitBody`).
 5. [ ] `minimalHit` is set to 0.01 or lower for ACE Ballistics.
 6. [ ] Run `hemtt check` to ensure no syntax errors.
+
+## 6. Official References
+When patching or extending external assets, ensure compliance with official engine structures:
+- [**CfgVehicles Config Reference**](https://community.bistudio.com/wiki/CfgVehicles_Config_Reference): Comprehensive list of vehicle and object properties.
+- [**CfgPatches**](https://community.bistudio.com/wiki/CfgPatches): Mandatory registration standard for all addons.
+- [**Arma 3: Damage Description**](https://community.bistudio.com/wiki/Arma_3:_Damage_Description): Technical breakdown of the damage engine and hitpoints.
