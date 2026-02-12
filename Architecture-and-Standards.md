@@ -25,3 +25,8 @@ The Arma 3 Launcher is highly sensitive to `meta.cpp` inconsistencies.
 
 - **Timestamp Standard:** We use the 64-bit Win32 FileTime epoch (100-nanosecond intervals since Jan 1, 1601).
 - **PublishedID Enforcement:** The `publishedid` in `meta.cpp` must match the Steam Workshop ID exactly. Our `build.sh` enforces this automatically.
+
+## Official References
+Our internal standards follow the core architecture of the Realvirtuality 4 engine:
+- [**The Virtual File System (VFS)**](https://community.bistudio.com/wiki/The_Virtual_File_System): The foundation of our `z\uksfta` and `x\uksfta` namespaces.
+- [**Arma 3: Modding - Basic Configs**](https://community.bistudio.com/wiki/Arma_3:_Modding_-_Basic_Configs): Industry standard for component registration.
