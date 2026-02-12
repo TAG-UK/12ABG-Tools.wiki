@@ -27,6 +27,7 @@
 ---
 
 ### 📖 **Resources**
+- [**Bot Integration**](BOT_INTEGRATION)
 - [Architecture](Architecture-and-Standards)
 - [Setup](Environment-Setup)
 - [Troubleshooting](Troubleshooting)
