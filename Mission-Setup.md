@@ -77,3 +77,9 @@ Verify mission dependencies against the unit's workspace and required mods:
 
 ---
 *Maintained by the UKSFTA Technical Operations Team*
+
+## 4. Official References
+For a complete list of supported parameters and advanced configurations, refer to the official Bohemia Interactive documentation:
+- [**Description.ext**](https://community.bistudio.com/wiki/Description.ext): Full mission header documentation.
+- [**Initialization Order**](https://community.bistudio.com/wiki/Initialization_Order): Detailed breakdown of script execution (Init.sqf, PreInit, PostInit).
+- [**CfgFunctions**](https://community.bistudio.com/wiki/CfgFunctions): Standard for registering mission-specific logic.
