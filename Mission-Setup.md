@@ -1,6 +1,6 @@
 # Mission Standardization
 
-Standardizes unit operations to ensure they meet quality, metadata, and architectural standards. UKSFTA missions are managed via HEMTT to provide automated auditing and versioning.
+Standardizes unit operations to ensure they meet quality, metadata, and architectural standards. TAG UK missions are managed via HEMTT to provide automated auditing and versioning.
 
 ## 1. Mission Management Standards
 
@@ -11,7 +11,7 @@ Use this when building a collection of missions to be released as a mod (appeari
 
 **Structure:**
 ```text
-UKSF-Operation-Pack/
+TAG-Operation-Pack/
 ├── addons/
 │   └── main/ (Standard mod logic/assets)
 └── missions/
@@ -26,8 +26,8 @@ UKSF-Operation-Pack/
 **HEMTT Configuration (`project.toml`):**
 ```toml
 [main]
-name = "UKSFTA Mission Pack"
-prefix = "x\uksfta"
+name = "TAG UK Mission Pack"
+prefix = "x\tag"
 # HEMTT automatically handles folders inside 'missions'
 ```
 
@@ -38,7 +38,7 @@ Use this for one-off operations or training missions where the repository **is**
 
 **Structure:**
 ```text
-UKSF_Op_Daybreak.altis/
+TAG_Op_Daybreak.altis/
 ├── .hemtt/
 ├── mission.sqm
 ├── description.ext
@@ -51,13 +51,13 @@ UKSF_Op_Daybreak.altis/
 ## 2. Technical Requirements
 
 ### VFS Namespace
-- **Addons**: `z\uksfta\addons` (Code and Assets)
-- **Missions**: `x\uksfta\missions` (Scenario Data)
+- **Addons**: `z\tag\addons` (Code and Assets)
+- **Missions**: `x\tag\missions` (Scenario Data)
 
 ### File Naming
 Mission PBOs MUST follow the Arma 3 engine naming convention: `name.world.pbo`
-- ✅ `uksfta_op_daybreak.altis.pbo`
-- ❌ `uksfta_mission_pack.pbo`
+- ✅ `tag_op_daybreak.altis.pbo`
+- ❌ `tag_mission_pack.pbo`
 
 ---
 
@@ -76,7 +76,7 @@ Verify mission dependencies against the unit's workspace and required mods:
 ```
 
 ---
-*Maintained by the UKSFTA Technical Operations Team*
+*Maintained by the TAG UK Technical Operations Team*
 
 ## 4. Official References
 For a complete list of supported parameters and advanced configurations, refer to the official Bohemia Interactive documentation:

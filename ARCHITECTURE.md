@@ -1,12 +1,12 @@
-# UKSFTA Architecture & Standards
+# TAG UK Architecture & Standards
 
 ## 1. The Real Virtuality Engine VFS
 
-The Arma 3 engine (Real Virtuality) utilizes a **Virtual File System (VFS)**. To prevent "Corrupt Mod" errors and performance bottlenecks, UKSFTA mods strictly adhere to these VFS standards:
+The Arma 3 engine (Real Virtuality) utilizes a **Virtual File System (VFS)**. To prevent "Corrupt Mod" errors and performance bottlenecks, TAG UK mods strictly adhere to these VFS standards:
 
 ### **Prefix Mapping ($PBOPREFIX$)**
 
-Every PBO must contain a `$PBOPREFIX$` file in its root. This defines the virtual path (e.g., `z\uksfta\main`).
+Every PBO must contain a `$PBOPREFIX$` file in its root. This defines the virtual path (e.g., `z\tag\main`).
 
 - **Requirement:** All internal references (includes, paths) must use the absolute virtual path.
 - **Validation:** Running `hemtt script check_prefixes` verifies this across the workspace.
@@ -15,13 +15,13 @@ Every PBO must contain a `$PBOPREFIX$` file in its root. This defines the virtua
 
 To minimize update sizes and validation errors, we decouple code from binary assets.
 
-### **The Brain: UKSFTA-Scripts**
+### **The Brain: 12ABG-Scripts**
 
 - **Purpose:** Centralized logic core.
 - **Registration:** Uses `CfgFunctions` for engine-native autoloading.
-- **Macros:** Integrates with the **CBA Framework** via `script_macros.hpp`. This allows using `GVAR(variable)` which resolves to `UKSFTA_scripts_main_variable`.
+- **Macros:** Integrates with the **CBA Framework** via `script_macros.hpp`. This allows using `GVAR(variable)` which resolves to `TAG_scripts_main_variable`.
 
-### **The Body: UKSFTA-Mods & Maps**
+### **The Body: 12ABG-Mods & Maps**
 
 - **Purpose:** 3D Models, Textures, and Terrains.
 - **Interaction:** These projects should contain zero raw `.sqf` files. They "call" the Brain via functions.
@@ -35,7 +35,7 @@ The Arma 3 Launcher is highly sensitive to `meta.cpp` inconsistencies.
 
 ## 4. Build System & Tooling
 
-UKSFTA uses a custom `build.sh` wrapper around HEMTT for binarization, signing, and staging.
+TAG UK uses a custom `build.sh` wrapper around HEMTT for binarization, signing, and staging.
 
 ### Build Commands
 

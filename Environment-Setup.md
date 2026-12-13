@@ -1,6 +1,6 @@
 # ⚙️ Environment Setup Guide
 
-Follow these steps to initialize a professional UKSFTA development environment. Our toolkit is designed for Linux environments but supports multiple distributions.
+Follow these steps to initialize a professional TAG UK development environment. Our toolkit is designed for Linux environments but supports multiple distributions.
 
 ---
 
@@ -58,9 +58,9 @@ The **Platinum DevOps Suite** will verify:
 
 ## 4. Workspace Initialization
 
-1. **Create Workspace**: `mkdir UKSFTA-Dev && cd UKSFTA-Dev`
-2. **Clone Tools**: `git clone git@github.com:UKSFTA/UKSFTA-Tools.git`
-3. **Bootstrap**: `cd UKSFTA-Tools && ./bootstrap.sh`
+1. **Create Workspace**: `mkdir 12ABG-Dev && cd 12ABG-Dev`
+2. **Clone Tools**: `git clone git@github.com:TAG-UK/12ABG-Tools.git`
+3. **Bootstrap**: `cd 12ABG-Tools && ./bootstrap.sh`
 4. **Link Projects**: Use the `update` command to propagate tools to your project repositories.
 
 ---

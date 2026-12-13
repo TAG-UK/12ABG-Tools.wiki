@@ -1,15 +1,15 @@
 # Production Workflow
 
-This is the standard "Runbook" for the UKSFTA mod lifecycle.
+This is the standard "Runbook" for the TAG UK mod lifecycle.
 
 ## 1. Scaffolding a New Project
 Never create a mod folder manually. Use the scaffold tool to ensure VFS compliance:
 ```bash
 # Standard mod (models/textures)
-./new_project.sh UKSFTA-MyMod standard
+./new_project.sh 12ABG-MyMod standard
 
 # Logic mod (CBA-macros/Functions)
-./new_project.sh UKSFTA-MyScript cba
+./new_project.sh 12ABG-MyScript cba
 ```
 
 ## 2. Dependency Management

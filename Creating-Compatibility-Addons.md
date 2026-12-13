@@ -8,10 +8,10 @@ All compats must follow the unit's Virtual File System (VFS) standard.
 
 ### Layout:
 ```text
-UKSFTA-Mods/
+12ABG-Mods/
 └── addons/
     └── compat/
-        ├── $PBOPREFIX$          <-- Mandatory: "z\uksfta\addons\compat"
+        ├── $PBOPREFIX$          <-- Mandatory: "z\tag\addons\compat"
         ├── config.cpp           <-- The logic
         └── data/                <-- Textures/UI icons
 ```
@@ -25,12 +25,12 @@ Arma loads PBOs based on the `requiredAddons` array.
 
 ```cpp
 class CfgPatches {
-    class UKSFTA_Mods_Compat {
-        name = "UKSF Taskforce Alpha - Mod Compatibility";
+    class TAG_Mods_Compat {
+        name = "TAG UK - Mod Compatibility";
         units[] = {}; // Automatically filled by our HEMTT Hook
         weapons[] = {};
         requiredAddons[] = {
-            "UKSFTA_Mods_Main", // Establish our categories/factions
+            "TAG_Mods_Main", // Establish our categories/factions
             "Arlit_Toyota"      // The ORIGINAL mod's patch class
         };
     };

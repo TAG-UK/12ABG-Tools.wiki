@@ -26,7 +26,7 @@ const { exec } = require('child_process');
 const path = require('path');
 
 /**
- * Execute a UKSFTA command and return the parsed result.
+ * Execute a TAG UK command and return the parsed result.
  * @param {string} subCommand - The tool command (e.g., 'dashboard')
  * @returns {Promise<Object>}
  */

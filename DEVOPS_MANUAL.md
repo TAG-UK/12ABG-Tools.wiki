@@ -1,22 +1,22 @@
-# UKSFTA Platinum DevOps Suite - Engineering Manual
+# TAG UK Platinum DevOps Suite - Engineering Manual
 
 ## 1. Unit Architecture
 
-The UKSFTA ecosystem utilizes a multi-repository structure managed by a centralized suite of automation tools. This ensures technical synchronization and "Diamond Grade" production standards across all unit assets.
+The TAG UK ecosystem utilizes a multi-repository structure managed by a centralized suite of automation tools. This ensures technical synchronization and "Diamond Grade" production standards across all unit assets.
 
 ## 2. Build Orchestration (`build.sh`)
 
 The master build script implements **Solid Staging** standards:
 
 - **Forensic Audit**: Executes `asset_auditor.py` pre-build to detect orphaned assets or VFS naming violations.
-- **Physical Staging**: Bypasses Linux/Proton symlink restrictions by physically copying PBOs and metadata into the Arma 3 root (`@UKSFTA-...`).
+- **Physical Staging**: Bypasses Linux/Proton symlink restrictions by physically copying PBOs and metadata into the Arma 3 root (`@12ABG-...`).
 - **Unit Hub Consolidation**: Automatically packages releases into standardized ZIP formats and moves them to the `all_releases` central hub.
 
 ## 3. Technical Hygiene Standards
 
 ### Virtual Filesystem (VFS)
 
-- **Diamond Prefix**: All addons MUST use the `z\uksfta\addons\<addon_name>` prefix.
+- **Diamond Prefix**: All addons MUST use the `z\tag\addons\<addon_name>` prefix.
 - **Header Isolation**: Core macros and versioning are managed via `script_component.hpp` and `script_version.hpp`.
 
 ### Commit Governance
@@ -26,7 +26,7 @@ The master build script implements **Solid Staging** standards:
 
 ## 4. Headless Validation Suite
 
-Located in `UKSFTA-Maps/tests/`, this suite allows for logic verification without launching Arma 3.
+Located in `12ABG-Maps/tests/`, this suite allows for logic verification without launching Arma 3.
 
 ### Tools
 
@@ -39,7 +39,7 @@ Located in `UKSFTA-Maps/tests/`, this suite allows for logic verification withou
 Run the master audit via:
 
 ```bash
-cd UKSFTA-Maps/tests
+cd 12ABG-Maps/tests
 ./run_tests.sh
 ```
 

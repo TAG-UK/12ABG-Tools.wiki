@@ -1,6 +1,6 @@
 # Environment Setup Guide
 
-Follow these steps to initialize a professional UKSFTA development environment on Linux.
+Follow these steps to initialize a professional TAG UK development environment on Linux.
 
 ## 1. System Dependencies
 
@@ -28,9 +28,9 @@ pip install rich requests pytest
 
 ## 3. DevOps Suite Initialization
 
-1. Create a parent development directory: `mkdir UKSFTA-Dev && cd UKSFTA-Dev`
-2. Clone the tools: `git clone git@github.com:UKSFTA/UKSFTA-Tools.git`
-3. Run the bootstrap: `cd UKSFTA-Tools && ./bootstrap.sh`
+1. Create a parent development directory: `mkdir 12ABG-Dev && cd 12ABG-Dev`
+2. Clone the tools: `git clone git@github.com:TAG-UK/12ABG-Tools.git`
+3. Run the bootstrap: `cd 12ABG-Tools && ./bootstrap.sh`
 4. Verify environment: `./tools/workspace_manager.py check-env`
 
 ## 4. Distributed Infrastructure (Optional)

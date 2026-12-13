@@ -8,7 +8,7 @@ The `update` command ensures that all projects in the workspace are using the la
 ```
 
 ## What it does:
-- Symlinks the `tools/` directory from `UKSFTA-Tools` to the project.
+- Symlinks the `tools/` directory from `12ABG-Tools` to the project.
 - Physically copies HEMTT hooks and scripts (for CI compatibility).
 - Updates GitHub Workflows (`lint.yml`, `build.yml`, etc.).
 - Enforces the latest unit `.gitignore` (Diamond Standard).

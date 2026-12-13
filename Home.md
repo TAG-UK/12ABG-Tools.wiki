@@ -1,6 +1,6 @@
-# UKSFTA-Tools
+# 12ABG-Tools
 
-Shared tooling for the UKSF Task Force Alpha Arma 3 workspace, written in Rust.
+Shared tooling for the TAG UK Arma 3 workspace, written in Rust.
 
 ## Usage
 
@@ -8,25 +8,25 @@ Run from a mod repository root (a directory containing `mod_sources.txt` and `ad
 
 ```bash
 # Preview what a sync would change
-uksfta sync --dry-run
+tag sync --dry-run
 
 # Copy PBOs from the local Steam Workshop cache into addons/, write mods.lock
-uksfta sync
+tag sync
 
 # Show which PBOs came from which Workshop mod
-uksfta identify
+tag identify
 
 # Confirm all locked PBOs are present
-uksfta verify
+tag verify
 
 # Audit each mod's PBOs against addons/ (present/missing per PBO)
-uksfta audit
+tag audit
 
 # Show only missing PBOs and per-mod counts
-uksfta audit --missing-only
+tag audit --missing-only
 
 # Compare mods.lock timestamps against the Workshop cache
-uksfta updates
+tag updates
 ```
 
 ## Input Format
@@ -75,16 +75,16 @@ All library folders come from `libraryfolders.vdf`, so extra libraries
 ## Installation
 
 Download the binary for your platform from the [Releases
-page](https://github.com/UKSFTA/UKSFTA-Tools/releases) and put it on your
+page](https://github.com/TAG-UK/12ABG-Tools/releases) and put it on your
 `PATH`:
 
 ```bash
 # Linux
-chmod +x uksfta-linux
-sudo mv uksfta-linux /usr/local/bin/uksfta
+chmod +x tag-linux
+sudo mv tag-linux /usr/local/bin/tag
 
 # Windows
-# rename uksfta-windows.exe to uksfta.exe and add to PATH
+# rename tag-windows.exe to tag.exe and add to PATH
 ```
 
 Or build from source: `cargo build --release` (Linux, macOS) /
@@ -94,4 +94,4 @@ Or build from source: `cargo build --release` (Linux, macOS) /
 
 This project is licensed under the MIT Licence. See the `LICENSE` file.
 
-### Maintained by the UKSF Taskforce Alpha Development Team
+### Maintained by the TAG UK Development Team

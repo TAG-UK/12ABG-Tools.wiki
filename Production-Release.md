@@ -1,6 +1,6 @@
 # Release Management
 
-The professional packaging and deployment pipeline for UKSFTA assets.
+The professional packaging and deployment pipeline for TAG UK assets.
 
 ## The Release Command
 ```bash

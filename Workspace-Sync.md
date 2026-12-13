@@ -33,7 +33,7 @@ Sync from the local Steam cache only (skips SteamCMD/Network calls):
 ## 📂 Project Structure
 A synchronized project will have the following layout:
 ```text
-UKSFTA-Project/
+12ABG-Project/
 ├── addons/
 │   ├── internal_component.pbo
 │   └── external_dependency.pbo  <-- Managed by Sync
